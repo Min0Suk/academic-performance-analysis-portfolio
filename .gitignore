@@ -1,12 +1,16 @@
-.venv/
-venv/
 __pycache__/
 *.py[cod]
 .pytest_cache/
+.venv/
+venv/
+.env
 .ipynb_checkpoints/
 .DS_Store
 Thumbs.db
-reports/*.json
+.vscode/
+# Generated outputs
 reports/*.csv
+reports/*.json
 reports/figures/*.png
-!reports/figures/.gitkeep
+reports/figures/*.jpg
+reports/figures/*.svg
